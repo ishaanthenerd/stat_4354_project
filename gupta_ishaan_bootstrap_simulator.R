@@ -406,7 +406,6 @@ process_game <- function(game_id) {
   out
 }
 
-# OLD VERSION
 bootstrap_data = function(bootstrap_size, rank) {
   pool   = eligible_pool(rank)
   choice = pool[sample.int(length(pool), bootstrap_size, replace = TRUE)]
@@ -425,6 +424,7 @@ bootstrap_data = function(bootstrap_size, rank) {
        Y2 = matrix(d$Y2, ncol = 1))
 }
 
+# OLD VERSION
 # bootstrap_data = function(bootstrap_size, rank, verbose = FALSE) {
 #   cat("running bootstrap:\nsize = ", bootstrap_size, 
 #       "\nrank = ", rank, "\n", sep = "")
